@@ -1,7 +1,18 @@
-import type { NextConfig } from "next";
+//import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
+//const nextConfig: NextConfig = {
+  //const nextConfig = {
+  //output: 'export',
+////};
+//module.exports = nextConfig;
+//export default nextConfig;
+
+
+// next.config.js
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: 'export',
 };
 
-export default nextConfig;
+module.exports = nextConfig;
